@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CleanArch.MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6fbf539526891e465b8c2c18fcd0384b32495ef")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5a7119697d517d910f857b8f72924b984f6b6d8")]
 [assembly: System.Reflection.AssemblyProductAttribute("CleanArch.MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CleanArch.MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
