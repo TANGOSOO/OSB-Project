@@ -39,13 +39,6 @@ namespace CleanArch.Infra.Data.Repositories {
             _context.SaveChanges();
         }
 
-        IEnumerable<Product> IProductRepository.GetProducts() {
-            throw new NotImplementedException();
-        }
-
-        public Task<Product> GetById(int id) {
-            throw new NotImplementedException();
-        }
     }
 
 }

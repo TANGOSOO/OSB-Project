@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CleanArch.Infra.Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8110897fbc152d2b499456578bac1bf8f67d0bf0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6fbf539526891e465b8c2c18fcd0384b32495ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("CleanArch.Infra.Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CleanArch.Infra.Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
